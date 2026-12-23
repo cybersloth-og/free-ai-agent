@@ -30,7 +30,8 @@ The model mapping file defines which NIM model endpoint to use for each task tag
   "image-caption": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
   "audio-stt": "openai/whisper-large-v3",
   "code-gen": "bigcode/starcoder2-15b",
-  "summarise": "nvidia/nemotron-3.5-lightning-30b-a3b"
+  "summarise": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "super-vl": "nvidia/nemotron-3-ultra-550b-a55b"
 }
 ```
 
@@ -44,6 +45,16 @@ The model mapping file defines which NIM model endpoint to use for each task tag
 | `audio-stt` | `openai/whisper-large-v3` | Speech-to-text transcription |
 | `code-gen` | `bigcode/starcoder2-15b` | Code generation and programming tasks |
 | `summarise` | `nvidia/nemotron-3.5-lightning-30b-a3b` | Text summarization |
+| `super-vl` | `nvidia/nemotron-3-ultra-550b-a55b` | Ultra-large vision-language modeling; detailed visual question answering, multi-image reasoning, chart/graph interpretation, multilingual visual grounding |
+
+### Model Comparison
+
+| Aspect | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning` | `nvidia/nemotron-3-ultra-550b-a55b` |
+|--------|-----------------------------------------------|-------------------------------------|
+| **Scale** | ~30B parameters, distilled | 550B ultra-large |
+| **Primary Use** | OCR, image caption, basic visual QA | Detailed visual QA, multi-image reasoning, chart/graph interpretation, multilingual visual grounding |
+| **Performance** | Faster, lower latency, lighter resource use | Heavier, higher latency, more VRAM required |
+| **Invocation** | `#nano-omni` or `#image-ocr` / `#image-caption` | `#super-vl` |
 
 ### Default Model
 
