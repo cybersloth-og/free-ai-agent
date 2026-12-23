@@ -1,0 +1,8 @@
+{
+  "text-chat": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "image-ocr": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+  "image-caption": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+  "audio-stt": "openai/whisper-large-v3",
+  "code-gen": "bigcode/starcoder2-15b",
+  "summarise": "nvidia/nemotron-3.5-lightning-30b-a3b"
+}
